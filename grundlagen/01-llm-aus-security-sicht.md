@@ -79,6 +79,9 @@ Das [OWASP LLM Top 10 (2025)](https://genai.owasp.org/llm-top-10/) und
 Kategorien und Techniken. Beide sind nützliche Orientierung für den Einstieg,
 ersetzen aber keine eigene Analyse der konkreten Architektur.
 
+![Angriffsoberfläche einer LLM-Anwendung: Context Window, Sprachmodell,
+Ausgabe und Werkzeuge mit nummerierten Angriffsvektoren](assets/llm-aus-security-sicht-flow.svg)
+
 ## Drei Angriffsklassen mit Beispielen
 
 ### Direkte Prompt Injection
